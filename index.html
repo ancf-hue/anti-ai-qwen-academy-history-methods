@@ -1,0 +1,2489 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>анти ии qwen академия | методические рекомендации по истории</title>
+  <meta name="description" content="Бесплатный социальный офлайн-проект. Методические рекомендации по истории для учителей по преподаванию учебного предмета в образовательных организациях с высокой долей обучающихся с рисками учебной неуспешности. Таблицы, схемы, факты, культура, карты, изображения, источники, аргументация, сочинение, формирующее оценивание. Белый фон, чёрные буквы, работает без интернета.">
+
+  <!-- favicon.ico должен лежать рядом с index.html -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="favicon.ico">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #ffffff;
+      color: #000000;
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    a {
+      color: #000000;
+      text-decoration: underline;
+    }
+
+    a:hover {
+      text-decoration: none;
+      border-bottom: 2px solid #000000;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid #000000;
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 100;
+      background: #000000;
+      color: #ffffff;
+      padding: 10px 14px;
+      border-radius: 0 0 10px 0;
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    .skip-link:focus {
+      left: 0;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: #ffffff;
+      border-bottom: 2px solid #000000;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .logo-wrap {
+      width: 46px;
+      height: 46px;
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #000000;
+      border-radius: 14px;
+      background: #ffffff;
+      overflow: hidden;
+    }
+
+    .brand-logo,
+    .brand-logo-fallback {
+      width: 46px;
+      height: 46px;
+      display: block;
+      object-fit: contain;
+      background: #ffffff;
+    }
+
+    .brand-logo-fallback {
+      display: none;
+    }
+
+    .logo-wrap.img-error .brand-logo {
+      display: none;
+    }
+
+    .logo-wrap.img-error .brand-logo-fallback {
+      display: block;
+    }
+
+    .brand strong {
+      display: block;
+      font-size: 16px;
+      line-height: 1.2;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+    }
+
+    .brand small {
+      display: block;
+      color: #000000;
+      font-size: 12px;
+      line-height: 1.35;
+      margin-top: 2px;
+    }
+
+    nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      max-width: 900px;
+    }
+
+    nav a {
+      color: #000000;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 13px;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 2px;
+      white-space: nowrap;
+    }
+
+    nav a:hover {
+      border-bottom-color: #000000;
+      text-decoration: none;
+    }
+
+    main {
+      padding-bottom: 40px;
+    }
+
+    section {
+      padding: 28px 0;
+      scroll-margin-top: 110px;
+    }
+
+    h1 {
+      font-size: clamp(32px, 5vw, 56px);
+      line-height: 1.05;
+      margin: 16px 0;
+      letter-spacing: -0.03em;
+    }
+
+    h2 {
+      font-size: clamp(24px, 3vw, 34px);
+      margin: 0 0 14px;
+      line-height: 1.15;
+      border-bottom: 2px solid #000000;
+      padding-bottom: 8px;
+    }
+
+    h3 {
+      font-size: 20px;
+      margin: 20px 0 10px;
+      line-height: 1.25;
+    }
+
+    h4 {
+      font-size: 16px;
+      margin: 16px 0 8px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul,
+    ol {
+      margin: 0 0 12px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 12px;
+      border: 1px solid #000000;
+      border-radius: 999px;
+      background: #ffffff;
+      font-size: 13px;
+      font-weight: 850;
+      line-height: 1.2;
+    }
+
+    .lead {
+      color: #000000;
+      max-width: 72ch;
+      font-size: 16px;
+    }
+
+    .note {
+      color: #000000;
+      font-size: 13px;
+      margin-top: 10px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #000000;
+      background: #ffffff;
+      color: #000000;
+      padding: 12px 16px;
+      border-radius: 14px;
+      font-weight: 850;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 15px;
+      transition: transform 0.12s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      text-decoration: none;
+      border-bottom: 3px solid #000000;
+    }
+
+    .btn.small {
+      padding: 9px 12px;
+      font-size: 14px;
+      border-radius: 12px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      padding: 42px 0 24px;
+      align-items: start;
+    }
+
+    .panel {
+      border: 1px solid #000000;
+      border-radius: 22px;
+      padding: 22px;
+      background: #ffffff;
+    }
+
+    .panel h3 {
+      margin-top: 0;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin: 16px 0;
+    }
+
+    .metric {
+      border: 1px solid #000000;
+      border-radius: 16px;
+      padding: 14px;
+      background: #ffffff;
+      min-height: 78px;
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 22px;
+      margin-bottom: 4px;
+      line-height: 1.1;
+    }
+
+    .metric span {
+      color: #000000;
+      font-size: 12px;
+      font-weight: 750;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 16px;
+      margin: 14px 0;
+    }
+
+    .card {
+      border: 1px solid #000000;
+      border-radius: 18px;
+      padding: 18px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 6px 10px;
+      border: 1px solid #000000;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 850;
+      margin-bottom: 10px;
+      background: #ffffff;
+    }
+
+    .callout {
+      border: 1px solid #000000;
+      border-left: 6px solid #000000;
+      padding: 14px 16px;
+      margin: 14px 0;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .callout p:last-child {
+      margin-bottom: 0;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 14px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0;
+      font-size: 0.95rem;
+      break-inside: auto;
+    }
+
+    caption {
+      text-align: left;
+      font-weight: 900;
+      padding-bottom: 8px;
+    }
+
+    th,
+    td {
+      border: 1px solid #000000;
+      padding: 9px 10px;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    th {
+      background: #ffffff;
+      font-weight: 900;
+    }
+
+    tr {
+      break-inside: avoid;
+    }
+
+    .algorithm {
+      counter-reset: step;
+      list-style: none;
+      padding-left: 0;
+      display: grid;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .algorithm li {
+      position: relative;
+      padding-left: 44px;
+      margin-bottom: 0;
+      break-inside: avoid;
+    }
+
+    .algorithm li::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 30px;
+      height: 30px;
+      border: 1px solid #000000;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      background: #ffffff;
+    }
+
+    .checklist {
+      list-style: none;
+      padding-left: 0;
+      display: grid;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .checklist li {
+      position: relative;
+      border: 1px solid #000000;
+      border-radius: 14px;
+      padding: 12px 14px 12px 42px;
+      background: #ffffff;
+      margin-bottom: 0;
+      break-inside: avoid;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .checklist li::before {
+      content: "☐";
+      position: absolute;
+      left: 12px;
+      top: 11px;
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    .checklist li.done {
+      border-width: 3px;
+      padding: 11px 13px 11px 41px;
+      font-weight: 850;
+    }
+
+    .checklist li.done::before {
+      content: "☒";
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .scheme-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+      margin: 14px 0;
+    }
+
+    .scheme-card {
+      border: 1px solid #000000;
+      border-radius: 18px;
+      padding: 18px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .scheme-card h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    .scheme-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      border: 1px solid #000000;
+      border-radius: 12px;
+      background: #ffffff;
+      margin: 10px 0;
+    }
+
+    .scheme-svg rect {
+      fill: #ffffff;
+      stroke: #000000;
+      stroke-width: 2;
+    }
+
+    .scheme-svg line,
+    .scheme-svg path {
+      stroke: #000000;
+      stroke-width: 2;
+      fill: none;
+    }
+
+    .scheme-svg polygon {
+      fill: #000000;
+    }
+
+    .scheme-svg text {
+      fill: #000000;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 13px;
+    }
+
+    .scheme-svg .small {
+      font-size: 11px;
+    }
+
+    .support-card {
+      border: 2px solid #000000;
+      border-radius: 24px;
+      padding: 24px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .support-card h2 {
+      margin-top: 0;
+    }
+
+    .phone {
+      font-weight: 900;
+      text-decoration: none;
+      border-bottom: 2px dashed #000000;
+      color: #000000;
+      white-space: nowrap;
+    }
+
+    .phone:hover {
+      border-bottom-style: solid;
+      text-decoration: none;
+    }
+
+    .inline-control {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 10px 0;
+    }
+
+    footer {
+      padding: 28px 0 46px;
+      color: #000000;
+      text-align: center;
+      border-top: 2px solid #000000;
+      margin-top: 24px;
+      font-size: 14px;
+    }
+
+    #toastRegion {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 1000;
+      display: grid;
+      gap: 10px;
+      max-width: min(380px, calc(100vw - 32px));
+    }
+
+    .toast {
+      padding: 12px 14px;
+      border: 2px solid #000000;
+      border-radius: 14px;
+      background: #ffffff;
+      font-weight: 850;
+    }
+
+    .toast.error {
+      background: #ffffff;
+    }
+
+    @media (max-width: 860px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .metrics {
+        grid-template-columns: 1fr;
+      }
+
+      nav {
+        gap: 8px;
+      }
+
+      nav a {
+        font-size: 12px;
+      }
+    }
+
+    @media print {
+      header,
+      nav,
+      .actions,
+      .btn,
+      button,
+      #toastRegion,
+      .skip-link {
+        display: none !important;
+      }
+
+      body {
+        background: #ffffff;
+        color: #000000;
+        font-size: 12pt;
+      }
+
+      .container {
+        width: 100%;
+      }
+
+      section {
+        padding: 12px 0;
+      }
+
+      .panel,
+      .card,
+      .scheme-card,
+      .support-card,
+      .callout {
+        background: #ffffff;
+        break-inside: avoid;
+      }
+
+      .table-wrap {
+        overflow: visible;
+      }
+
+      .checklist li.done {
+        background: #ffffff;
+      }
+
+      table {
+        font-size: 10.5pt;
+      }
+
+      a[href^="http"]::after,
+      a[href^="tel"]::after {
+        content: " (" attr(href) ")";
+        font-size: 90%;
+        color: #000000;
+      }
+
+      .support-card {
+        border: 1px solid #000000;
+      }
+
+      .phone {
+        border-bottom: 1px solid #000000;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">перейти к содержимому</a>
+
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <span class="logo-wrap">
+          <img
+            class="brand-logo"
+            src="favicon.ico"
+            alt="логотип анти ии qwen академия"
+            onerror="this.parentElement.classList.add('img-error')"
+          >
+          <svg class="brand-logo-fallback" viewBox="0 0 64 64" role="img" aria-label="запасной логотип анти ии qwen академия">
+            <rect x="2" y="2" width="60" height="60" rx="16" fill="#000000"></rect>
+            <circle cx="30" cy="30" r="16" fill="none" stroke="#ffffff" stroke-width="5"></circle>
+            <path d="M40 40 L52 52" stroke="#ffffff" stroke-width="6" stroke-linecap="round"></path>
+          </svg>
+        </span>
+
+        <div>
+          <strong>анти ии qwen академия</strong>
+          <small>методические рекомендации по истории • 2027</small>
+        </div>
+      </div>
+
+      <nav aria-label="основная навигация">
+        <a href="#why">зачем</a>
+        <a href="#diagnostics">диагностика</a>
+        <a href="#problems">проблемы</a>
+        <a href="#facts">факты</a>
+        <a href="#dates">даты</a>
+        <a href="#culture">культура</a>
+        <a href="#maps">карты</a>
+        <a href="#images">изображения</a>
+        <a href="#sources">источники</a>
+        <a href="#instruction">текст</a>
+        <a href="#argumentation">аргументация</a>
+        <a href="#essay">сочинение</a>
+        <a href="#methods">методика</a>
+        <a href="#errors">ошибки</a>
+        <a href="#motivation">мотивация</a>
+        <a href="#assessment">оценивание</a>
+        <a href="#exam">экзамен</a>
+        <a href="#checklist">чек-лист</a>
+        <a href="#about">о проекте</a>
+        <a href="#support">поддержать</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero" id="top">
+      <div>
+        <span class="badge">бесплатный социальный офлайн-проект</span>
+        <h1>методические рекомендации по истории</h1>
+        <p class="lead">
+          Для учителей по преподаванию учебного предмета в образовательных организациях
+          с высокой долей обучающихся с рисками учебной неуспешности.
+        </p>
+        <p class="lead">
+          Материал помогает учителю выявить причины трудностей, систематизировать работу
+          с историческими фактами, картами, изображениями, источниками, аргументацией
+          и историческим сочинением, а также выстроить подготовку к экзамену через
+          диагностики, таблицы, алгоритмы, приёмы запоминания дат и формирующее оценивание
+          без механического заучивания.
+        </p>
+
+        <div class="actions">
+          <button class="btn" type="button" onclick="window.print()">печать / pdf</button>
+          <a class="btn" href="#diagnostics">таблица диагностики</a>
+          <a class="btn" href="#facts">работа с фактами</a>
+          <a class="btn" href="#essay">историческое сочинение</a>
+          <a class="btn" href="#checklist">чек-лист учителя</a>
+          <a class="btn" href="#support">поддержать проект</a>
+        </div>
+      </div>
+
+      <aside class="panel" aria-label="краткая информация о документе">
+        <h3>быстрые ориентиры</h3>
+        <div class="metrics">
+          <div class="metric">
+            <strong>20</strong>
+            <span>разделов</span>
+          </div>
+          <div class="metric">
+            <strong>19</strong>
+            <span>таблиц</span>
+          </div>
+          <div class="metric">
+            <strong>8+</strong>
+            <span>схем и алгоритмов</span>
+          </div>
+          <div class="metric">
+            <strong>0</strong>
+            <span>сбора данных</span>
+          </div>
+        </div>
+
+        <p class="note">
+          Основа: методические рекомендации И.А. Артасова, 2020 г., анализ типичных проблем
+          подготовки участников ЕГЭ по истории, открытые банковские материалы ФИПИ.
+        </p>
+        <p class="note">
+          Перед публичным использованием сверяйте нумерацию, формат и критерии
+          экзаменационных заданий с актуальной спецификацией текущего года.
+        </p>
+      </aside>
+    </section>
+
+    <section id="why">
+      <h2>1. зачем нужен проект</h2>
+      <p>
+        Частой причиной учебной неуспешности обучающихся является слабая сформированность
+        метапредметных умений и/или существенные пробелы в базовой предметной подготовке.
+      </p>
+      <p>
+        История требует одновременного владения фактическим материалом, умением работать
+        с картами, изображениями, источниками, аргументировать точку зрения и писать
+        связный текст. Слабоуспевающий ученик часто не «не хочет учиться», а не понимает,
+        как связаны факт, карта, источник и аргумент.
+      </p>
+      <p>
+        Проект помогает учителю выстроить адресную работу: диагностировать дефицит,
+        систематизировать факты, отработать карты и изображения, научить работать с текстом
+        источника и писать историческое сочинение.
+      </p>
+
+      <div class="callout">
+        <p>
+          <strong>Главный принцип:</strong> по итогам диагностики складывается содержательная
+          картина проблем в обучении каждого класса, которая берётся за основу адресной
+          корректировки методики работы учителя и образовательных программ.
+        </p>
+        <p>
+          <strong>Ключевой вопрос учителя:</strong> не только «Какой ответ?»,
+          но и <strong>«Как ты это узнал: по факту, карте, источнику или аргументу?»</strong>
+        </p>
+      </div>
+    </section>
+
+    <section id="diagnostics">
+      <h2>2. диагностика рисков учебной неуспешности</h2>
+      <p>
+        Перед корректировкой методики важно понять, какая именно проблема преобладает
+        в классе или у конкретного ученика.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 1. карта диагностики по истории</caption>
+          <thead>
+            <tr>
+              <th>признак проблемы</th>
+              <th>что проверять</th>
+              <th>первый шаг учителя</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Слабые читательские навыки и работа с информацией</td>
+              <td>
+                Умение понять условие, выделить событие, период, деятеля, источник, карту,
+                изображение, вопрос, ограничение.
+              </td>
+              <td>
+                Учить выписывать ключевые слова, пересказывать условие своими словами,
+                находить ответ в тексте, таблице, схеме или источнике.
+              </td>
+            </tr>
+            <tr>
+              <td>Незнание исторических фактов</td>
+              <td>
+                Знание основных событий, дат, периодов, терминов, исторических реалий,
+                фактов культуры.
+              </td>
+              <td>
+                Вводить опорные таблицы «событие — период — участник — следствие»,
+                работать через главный факт и логическое «накручивание» материала.
+              </td>
+            </tr>
+            <tr>
+              <td>Незнание исторических деятелей</td>
+              <td>
+                Умение соотносить деятеля с эпохой, событиями, поступками, последствиями.
+              </td>
+              <td>
+                Использовать карточки «деятель — эпоха — события — действия — оценка»,
+                тренировать узнавание по деятельности, а не только по имени.
+              </td>
+            </tr>
+            <tr>
+              <td>Слабые причинно-следственные связи</td>
+              <td>
+                Умение называть причину, событие, следствие, влиять на дальнейшую историю.
+              </td>
+              <td>
+                Вводить алгоритм: что произошло → почему → кто участвовал → к чему привело →
+                как повлияло дальше.
+              </td>
+            </tr>
+            <tr>
+              <td>Трудности с исторической картой</td>
+              <td>
+                Атрибуция карты, чтение легенды, направление движения войск, географические объекты,
+                привязка к периоду.
+              </td>
+              <td>
+                Регулярно работать с картой как источником знаний, а не только как средством проверки.
+              </td>
+            </tr>
+            <tr>
+              <td>Трудности с изображениями и источниками</td>
+              <td>
+                Узнавание памятников, марок, картин, схем; анализ письменного источника;
+                отделение факта от мнения.
+              </td>
+              <td>
+                Учить сначала определять эпоху и контекст, затем искать информацию в самом
+                изображении или тексте источника.
+              </td>
+            </tr>
+            <tr>
+              <td>Слабая самоорганизация и рефлексия</td>
+              <td>
+                Умение планировать ответ, проверять фактическую точность, замечать противоречие,
+                исправлять ошибку без подсказки.
+              </td>
+              <td>
+                Вводить алгоритм: понял задание → определил период → нашёл факт → проверил
+                связь → сформулировал ответ.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="problems">
+      <h2>3. типичные проблемы по истории</h2>
+      <p>
+        Анализ результатов ЕГЭ и ВПР показывает, что у слабоуспевающих обучающихся
+        наибольшие трудности вызывают задания на знание фактов истории культуры,
+        исторических деятелей, работу с исторической картой и изобразительной наглядностью.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <span class="tag">факты</span>
+          <h3>слабое знание фактов</h3>
+          <p>
+            Обучающиеся плохо усваивают информацию о деятельности исторических личностей,
+            событиях, процессах и явлениях.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">культура</span>
+          <h3>история культуры</h3>
+          <p>
+            Произведения культуры, имена деятелей культуры часто даются списком,
+            без раскрытия особенностей произведений и фактов биографий.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">карты</span>
+          <h3>работа с картой</h3>
+          <p>
+            Обучающиеся не умеют проводить атрибуцию карты, определять события,
+            соотносить карту с историческим периодом, извлекать информацию.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">изображения</span>
+          <h3>анализ изображений</h3>
+          <p>
+            Задания на узнавание и анализ изображений требуют контекстных знаний,
+            которые у слабоуспевающих обучающихся часто отсутствуют.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">источники</span>
+          <h3>работа с источником</h3>
+          <p>
+            Неумение проводить атрибуцию источника, отбирать информацию по критериям,
+            использовать контекстные знания.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">сочинение</span>
+          <h3>историческое сочинение</h3>
+          <p>
+            Ошибки в указании конкретных действий исторических личностей, причинно-следственных
+            связей, влияния событий на дальнейшую историю.
+          </p>
+        </article>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 2. зоны повышенного риска</caption>
+          <thead>
+            <tr>
+              <th>содержательная линия</th>
+              <th>что вызывает трудности</th>
+              <th>что усиливать</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>История культуры</td>
+              <td>
+                Соотнесение памятников культуры с эпохами, авторами, характеристиками.
+              </td>
+              <td>
+                Связь культуры с политическими и социально-экономическими процессами,
+                работа с изображениями, анализ произведений.
+              </td>
+            </tr>
+            <tr>
+              <td>Исторические деятели</td>
+              <td>
+                Знание конкретных действий, роли в событиях, современников.
+              </td>
+              <td>
+                Карточки «личность — действие — событие — результат», хронологические
+                таблицы, сравнение деятелей.
+              </td>
+            </tr>
+            <tr>
+              <td>Историческая карта</td>
+              <td>
+                Атрибуция, определение событий, чтение легенды, контекстные знания.
+              </td>
+              <td>
+                Работа с контурными картами, максимальный анализ карты, картографические
+                диктанты.
+              </td>
+            </tr>
+            <tr>
+              <td>Изобразительная наглядность</td>
+              <td>
+                Узнавание, анализ, контекстные знания.
+              </td>
+              <td>
+                Работа с изображениями, анализ деталей, связь с историческими фактами.
+              </td>
+            </tr>
+            <tr>
+              <td>Письменные источники</td>
+              <td>
+                Атрибуция, поиск информации, контекстные знания.
+              </td>
+              <td>
+                Пошаговый разбор источника, выделение ключевых слов, связь с эпохой.
+              </td>
+            </tr>
+            <tr>
+              <td>Аргументация</td>
+              <td>
+                Отсутствие связи факта с точкой зрения, фактическая ошибка, отсутствие факта.
+              </td>
+              <td>
+                Схема «тезис — факт — объяснение связи — вывод», тренировка на простых
+                примерах.
+              </td>
+            </tr>
+            <tr>
+              <td>Историческое сочинение</td>
+              <td>
+                Конкретные действия личностей, причинно-следственные связи, влияние
+                на дальнейшую историю, фактические ошибки.
+              </td>
+              <td>
+                Пошаговый план, работа с критериями, минимизация объёма, проверка фактов.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="facts">
+      <h2>4. работа с историческими фактами</h2>
+      <p>
+        Важнейшим направлением работы со слабоуспевающими обучающимися является освоение
+        массива исторических фактов. В методике преподавания истории принято разделять
+        главные и неглавные исторические факты.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 3. главные и неглавные исторические факты</caption>
+          <thead>
+            <tr>
+              <th>тип факта</th>
+              <th>характеристика</th>
+              <th>пример</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>главные факты</td>
+              <td>
+                Имеют большое значение для понимания исторического процесса, передают
+                основное фактологическое содержание периода, определяют происхождение
+                и связь событий и явлений.
+              </td>
+              <td>
+                Образование Древнерусского государства, крещение Руси, начало распада
+                Древнерусского государства.
+              </td>
+            </tr>
+            <tr>
+              <td>неглавные факты</td>
+              <td>
+                Производные от главных, детализируют и конкретизируют главные факты.
+              </td>
+              <td>
+                Строительство Софийского собора в Киеве, конкретные действия князей.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>этапы изучения главного факта</h3>
+      <ol class="algorithm">
+        <li>Выделить главный факт и дать краткую характеристику-определение.</li>
+        <li>Провести анализ-описание главного факта.</li>
+        <li>Установить «внешние» причинно-следственные связи с другими событиями.</li>
+        <li>Указать исторических деятелей и их конкретные действия.</li>
+      </ol>
+
+      <div class="callout">
+        <p>
+          <strong>Методический смысл:</strong> такое «накручивание» на главный факт
+          связанного с ним предметного материала способствует лучшему пониманию
+          и запоминанию исторического материала.
+        </p>
+      </div>
+
+      <div class="scheme-grid">
+        <article class="scheme-card">
+          <h3>схема: изучение главного факта</h3>
+          <svg class="scheme-svg" viewBox="0 0 760 220" role="img" aria-label="схема изучения главного факта">
+            <rect x="280" y="20" width="200" height="60"></rect>
+            <text x="380" y="45" text-anchor="middle">главный факт</text>
+            <text x="380" y="63" text-anchor="middle" class="small">событие, процесс, явление</text>
+
+            <line x1="380" y1="80" x2="150" y2="120"></line>
+            <line x1="380" y1="80" x2="380" y2="120"></line>
+            <line x1="380" y1="80" x2="610" y2="120"></line>
+
+            <rect x="40" y="120" width="220" height="60"></rect>
+            <text x="150" y="145" text-anchor="middle">причины</text>
+            <text x="150" y="163" text-anchor="middle" class="small">что привело к факту</text>
+
+            <rect x="280" y="120" width="200" height="60"></rect>
+            <text x="380" y="145" text-anchor="middle">содержание</text>
+            <text x="380" y="163" text-anchor="middle" class="small">как происходило</text>
+
+            <rect x="500" y="120" width="220" height="60"></rect>
+            <text x="610" y="145" text-anchor="middle">последствия</text>
+            <text x="610" y="163" text-anchor="middle" class="small">что изменилось</text>
+          </svg>
+        </article>
+
+        <article class="scheme-card">
+          <h3>схема: причинно-следственная связь</h3>
+          <svg class="scheme-svg" viewBox="0 0 760 180" role="img" aria-label="схема причинно-следственной связи">
+            <rect x="20" y="60" width="180" height="60"></rect>
+            <text x="110" y="85" text-anchor="middle">причина</text>
+            <text x="110" y="103" text-anchor="middle" class="small">событие, явление</text>
+
+            <line x1="200" y1="90" x2="280" y2="90"></line>
+            <polygon points="280,90 270,85 270,95"></polygon>
+
+            <rect x="285" y="60" width="180" height="60"></rect>
+            <text x="375" y="85" text-anchor="middle">следствие</text>
+            <text x="375" y="103" text-anchor="middle" class="small">результат</text>
+
+            <line x1="465" y1="90" x2="545" y2="90"></line>
+            <polygon points="545,90 535,85 535,95"></polygon>
+
+            <rect x="550" y="60" width="180" height="60"></rect>
+            <text x="640" y="85" text-anchor="middle">влияние</text>
+            <text x="640" y="103" text-anchor="middle" class="small">на дальнейшую историю</text>
+          </svg>
+        </article>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Совет:</strong> при изучении фактов истории культуры важно устанавливать
+          связи с главными фактами политической и социально-экономической истории,
+          например: крещение Руси → развитие храмового строительства → строительство
+          Софийского собора в Киеве.
+        </p>
+      </div>
+    </section>
+
+    <section id="dates">
+      <h2>5. приёмы запоминания дат и хронологии</h2>
+      <p>
+        Одна из самых частых причин неуспеха — путаница веков и годов. Слабоуспевающим
+        ученикам нужно не просто заучивать даты, а создавать ассоциативные опоры.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 4. приёмы запоминания дат</caption>
+          <thead>
+            <tr>
+              <th>приём</th>
+              <th>как работает</th>
+              <th>пример</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Опорные даты правления</td>
+              <td>
+                Запомнить годы начала и конца правления ключевого деятеля, чтобы
+                ориентироваться внутри периода.
+              </td>
+              <td>
+                Иван Грозный: 1533–1584. Любое событие XV века до 1533 — ещё не он.
+              </td>
+            </tr>
+            <tr>
+              <td>Ассоциация с культурой</td>
+              <td>
+                Привязать дату к памятнику архитектуры, картине или литературному произведению.
+              </td>
+              <td>
+                1555–1561 — строительство Собора Василия Блаженного.
+              </td>
+            </tr>
+            <tr>
+              <td>Логическая цепочка</td>
+              <td>
+                Выстроить последовательность событий внутри периода: причина → событие → следствие.
+              </td>
+              <td>
+                Крестьянская война 1773–1775 → указ о губернской реформе 1775.
+              </td>
+            </tr>
+            <tr>
+              <td>Сравнение параллельных процессов</td>
+              <td>
+                Сопоставить российскую и мировую историю одного времени.
+              </td>
+              <td>
+                1789 — Великая французская революция одновременно с началом правления Павла I (1796).
+              </td>
+            </tr>
+            <tr>
+              <td>Карта времени</td>
+              <td>
+                Рисовать горизонтальную линию с ключевыми точками и подписями.
+              </td>
+              <td>
+                IX век → X век → XI век: Рюриковичи → Крещение Руси → Ярослав Мудрый.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Важно:</strong> не требуйте от слабого ученика помнить все даты сразу.
+          Лучше закрепить 5–7 опорных дат на каждый период и уже вокруг них строить остальное.
+        </p>
+      </div>
+    </section>
+
+    <section id="culture">
+      <h2>6. история культуры</h2>
+      <p>
+        Основная причина низких результатов выполнения заданий по истории культуры
+        состоит в том, что из-за нехватки времени эти темы в школьном курсе истории,
+        как правило, изучаются по «остаточному принципу».
+      </p>
+
+      <h3>рекомендации</h3>
+      <ul>
+        <li>связывать факты истории культуры с событиями, явлениями и процессами политической и социально-экономической истории;</li>
+        <li>использовать изображения произведений культуры, памятников архитектуры, скульптуры;</li>
+        <li>знакомиться с содержанием литературных произведений, историей их создания;</li>
+        <li>применять ИКТ и внеклассные формы работы;</li>
+        <li>выполнять задания на узнавание изображений.</li>
+      </ul>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 5. маркеры эпох в истории культуры</caption>
+          <thead>
+            <tr>
+              <th>период</th>
+              <th>культурные маркеры</th>
+              <th>на что обращать внимание</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>с древнейших времён до начала XVI века</td>
+              <td>
+                Древнерусское зодчество, иконопись, летописание, христианские символы,
+                княжеские памятники.
+              </td>
+              <td>
+                Софийские соборы, иконы, летописи, древние города Руси.
+              </td>
+            </tr>
+            <tr>
+              <td>начало XVI века — конец XVII века</td>
+              <td>
+                Московское царство, печатное дело, храмовое строительство, укрепление
+                государственной символики.
+              </td>
+              <td>
+                Имя царя, государственные печати, соборы, книги, церковные соборы.
+              </td>
+            </tr>
+            <tr>
+              <td>конец XVII века — начало XX века</td>
+              <td>
+                Имперский период, петровские реформы, дворянская культура, наука, искусство,
+                промышленность.
+              </td>
+              <td>
+                Санкт-Петербург, академия, театры, портреты, государственные награды.
+              </td>
+            </tr>
+            <tr>
+              <td>начало XX века — начало XXI века</td>
+              <td>
+                Модерн, авангард, советская культура, война, космос, современность.
+              </td>
+              <td>
+                Плакаты, монументы, техника, кинематограф, символика побед.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Пример задания:</strong> рассмотрите изображение и выполните задания.
+          Кто является автором данной картины? Укажите с точностью до половины века период,
+          когда была создана картина. Укажите название города, где произошли изображённые
+          события.
+        </p>
+      </div>
+    </section>
+
+    <section id="maps">
+      <h2>7. работа с исторической картой</h2>
+      <p>
+        Задания на работу с исторической картой вызывают очень серьёзные трудности
+        у слабоуспевающих обучающихся. Необходимо уметь проводить атрибуцию карты,
+        определять события, соотносить карту с историческим периодом, работать
+        с картографической информацией и использовать контекстные знания.
+      </p>
+
+      <h3>рекомендации</h3>
+      <ul>
+        <li>работать с контурными картами, в том числе по памяти;</li>
+        <li>проводить картографические диктанты;</li>
+        <li>стремиться к максимальному анализу карты, предлагая больше заданий, чем в варианте ЕГЭ;</li>
+        <li>учить читать легенду карты, определять условные обозначения;</li>
+        <li>связывать карту с историческими событиями и деятелями.</li>
+      </ul>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 6. алгоритм работы с исторической картой</caption>
+          <thead>
+            <tr>
+              <th>этап</th>
+              <th>действие ученика</th>
+              <th>на что обращать внимание</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>атрибуция карты</td>
+              <td>
+                Определить, какому событию, явлению или процессу посвящена карта.
+              </td>
+              <td>
+                Название, легенда, условные обозначения, границы, направления.
+              </td>
+            </tr>
+            <tr>
+              <td>чтение легенды</td>
+              <td>
+                Расшифровать символы: войска, границы, сражения, походы, линии фронта.
+              </td>
+              <td>
+                Цвет, стрелки, цифры, подписи, масштабы.
+              </td>
+            </tr>
+            <tr>
+              <td>географическая привязка</td>
+              <td>
+                Найти города, реки, регионы, рубежи, направления движения.
+              </td>
+              <td>
+                Расположение объектов часто помогает определить битву или кампанию.
+              </td>
+            </tr>
+            <tr>
+              <td>соотнесение с периодом</td>
+              <td>
+                Определить век, год или исторический контекст.
+              </td>
+              <td>
+                Границы государств, названия территорий, участники.
+              </td>
+            </tr>
+            <tr>
+              <td>работа с контекстом</td>
+              <td>
+                Вспомнить события, деятелей, причины и следствия.
+              </td>
+              <td>
+                Карта не должна читаться изолированно от курса истории.
+              </td>
+            </tr>
+            <tr>
+              <td>проверка вывода</td>
+              <td>
+                Сверить ответ с вопросом задания и источниками.
+              </td>
+              <td>
+                Не приписывать карте того, чего в ней нет.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Пример задания:</strong> укажите название месяца, когда началось
+          наступление Красной армии от линии фронта, обозначенной в легенде схемы
+          цифрой «3». Укажите название города, обозначенного на схеме цифрой «1».
+          Укажите фамилию военачальника, командовавшего Донским фронтом.
+        </p>
+      </div>
+    </section>
+
+    <section id="images">
+      <h2>8. работа с изобразительной наглядностью</h2>
+      <p>
+        Задания на анализ изобразительной наглядности предполагают узнавание изображений
+        и анализ изображений, который может осуществляться как с привлечением контекстных
+        знаний, так и без их привлечения.
+      </p>
+
+      <h3>рекомендации</h3>
+      <ul>
+        <li>учить узнавать изображения наиболее известных произведений культуры;</li>
+        <li>определять время создания, место расположения, автора;</li>
+        <li>связывать изображение с историческими фактами и событиями;</li>
+        <li>анализировать детали изображения;</li>
+        <li>выполнять задания на анализ изображений, включающих текст.</li>
+      </ul>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 7. алгоритм анализа изображения</caption>
+          <thead>
+            <tr>
+              <th>шаг</th>
+              <th>что делать</th>
+              <th>пример вопроса</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>общее восприятие</td>
+              <td>
+                Определить тип изображения: марка, картина, памятник, схема, плакат, фотография.
+              </td>
+              <td>
+                Что перед нами?
+              </td>
+            </tr>
+            <tr>
+              <td>детали</td>
+              <td>
+                Найти надписи, символы, даты, имена, гербы, архитектурные элементы.
+              </td>
+              <td>
+                Какие текстовые и визуальные маркеры есть?
+              </td>
+            </tr>
+            <tr>
+              <td>атрибуция</td>
+              <td>
+                Соотнести изображение с эпохой, событием, деятелем или государством.
+              </td>
+              <td>
+                Какому периоду оно принадлежит?
+              </td>
+            </tr>
+            <tr>
+              <td>контекст</td>
+              <td>
+                Привлечь знания курса: война, реформа, культура, международные отношения.
+              </td>
+              <td>
+                Какое событие связано с изображённым?
+              </td>
+            </tr>
+            <tr>
+              <td>проверка суждений</td>
+              <td>
+                Сверить каждое утверждение с изображением и знаниями.
+              </td>
+              <td>
+                Где в задании факт, а где вывод?
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Пример задания:</strong> рассмотрите изображение и выполните задания.
+          Укажите год, когда была выпущена данная марка. Назовите руководителя СССР
+          в период, когда была выпущена марка. Укажите год, когда было образовано
+          государство, упомянутое на марке. Укажите название города, изображённого
+          на марке.
+        </p>
+      </div>
+    </section>
+
+    <section id="sources">
+      <h2>9. работа с письменными источниками</h2>
+      <p>
+        Задания на работу с историческими источниками сводятся к следующим требованиям:
+        уметь проводить атрибуцию источника, отбирать информацию по определённым критериям,
+        использовать контекстные знания.
+      </p>
+
+      <h3>рекомендации</h3>
+      <ul>
+        <li>учить определять автора, время, событие, о котором идёт речь;</li>
+        <li>выделять ключевые слова и фразы;</li>
+        <li>отбирать информацию, данную в явном виде;</li>
+        <li>связывать содержание источника с историческим контекстом;</li>
+        <li>обращать внимание на точность передачи смысла положений текста.</li>
+      </ul>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 8. уровни работы с историческим источником</caption>
+          <thead>
+            <tr>
+              <th>уровень</th>
+              <th>что делает ученик</th>
+              <th>типичная ошибка</th>
+              <th>помощь учителя</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>атрибуция</td>
+              <td>
+                Определяет автора, эпоху, событие, тип документа.
+              </td>
+              <td>
+                Неверно определяет период или приписывает текст не тому деятелю.
+              </td>
+              <td>
+                Разбирать маркеры: имена, должности, события, стилистику, реалии.
+              </td>
+            </tr>
+            <tr>
+              <td>поиск информации</td>
+              <td>
+                Находит в тексте ответ на конкретный вопрос.
+              </td>
+              <td>
+                Добавляет то, чего нет в источнике.
+              </td>
+              <td>
+                Требовать цитирование или пересказ только по тексту.
+              </td>
+            </tr>
+            <tr>
+              <td>контекстные знания</td>
+              <td>
+                Использует знания курса для объяснения смысла.
+              </td>
+              <td>
+                Противоречит источнику или подменяет факт мнением.
+              </td>
+              <td>
+                Учить разделять: что сказал источник, что знаем мы, что следует вывод.
+              </td>
+            </tr>
+            <tr>
+              <td>оценка достоверности</td>
+              <td>
+                Понимает субъективность автора, цель документа.
+              </td>
+              <td>
+                Принимает все утверждения как бесспорный факт.
+              </td>
+              <td>
+                Задавать вопросы: кто пишет, зачем, кому, о чём умалчивает.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Важно:</strong> верное выполнение задания на атрибуцию письменного исторического
+          источника — наиболее важный шаг в выполнении всей системы заданий к этому источнику.
+          Правильная атрибуция позволяет понять исторический контекст и повысить эффективность
+          работы с информацией и контекстными знаниями.
+        </p>
+      </div>
+    </section>
+
+    <section id="instruction">
+      <h2>10. работа с инструкцией и текстом задания</h2>
+      <p>
+        Многие ошибки возникают не из-за незнания истории, а из-за непонимания того,
+        что именно требуется в задании. Учителю важно научить ученика читать инструкцию
+        как рабочий инструмент.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 9. разбор инструкции задания</caption>
+          <thead>
+            <tr>
+              <th>вопрос к инструкции</th>
+              <th>что искать</th>
+              <th>зачем это нужно</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Что нужно сделать?</td>
+              <td>
+                Глагол действия: назовите, укажите, объясните, выберите, установите соответствие.
+              </td>
+              <td>
+                Понять тип ответа: слово, фраза, выбор, развёрнутое обоснование.
+              </td>
+            </tr>
+            <tr>
+              <td>На какой основе отвечать?</td>
+              <td>
+                «По тексту», «по знаниям курса», «используя отрывок и знания по истории».
+              </td>
+              <td>
+                Не смешивать информацию из источника и внешние знания там, где это запрещено.
+              </td>
+            </tr>
+            <tr>
+              <td>Сколько элементов требуется?</td>
+              <td>
+                Два события, три суждения, две причинно-следственные связи.
+              </td>
+              <td>
+                Выполнить полное требование и не потерять баллы за неполноту.
+              </td>
+            </tr>
+            <tr>
+              <td>Есть ли ограничения?</td>
+              <td>
+                «Кроме указанной в задании», «в порядке хронологии», «без повторов».
+              </td>
+              <td>
+                Избежать формальных ошибок, которые снижают оценку.
+              </td>
+            </tr>
+            <tr>
+              <td>Как проверить себя?</td>
+              <td>
+                Перечитать свой ответ вместе с условием.
+              </td>
+              <td>
+                Заметить противоречие или пропущенный пункт до сдачи работы.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Приём для урока:</strong> перед выполнением любого задания пусть ученик
+          вслух скажет: «Здесь нужно назвать…, опираясь на…, в количестве…». Это снижает
+          количество ошибок, связанных с невнимательностью.
+        </p>
+      </div>
+    </section>
+
+    <section id="argumentation">
+      <h2>11. аргументация точки зрения</h2>
+      <p>
+        Задания на аргументацию требуют не только указать исторический факт, но и объяснить,
+        как этот факт подтверждает или опровергает данную в задании точку зрения.
+      </p>
+
+      <h3>типичные ошибки</h3>
+      <ul>
+        <li>отсутствие связи приведённого факта с аргументируемой точкой зрения;</li>
+        <li>отсутствие необходимого для аргументации факта;</li>
+        <li>фактические ошибки, которые не позволяют засчитать аргумент.</li>
+      </ul>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 10. схема аргументации</caption>
+          <thead>
+            <tr>
+              <th>элемент</th>
+              <th>что должно быть</th>
+              <th>пример</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>тезис</td>
+              <td>точка зрения, которую нужно подтвердить или опровергнуть</td>
+              <td>«Петру I не удалось заложить основы для дальнейшего успешного развития экономики страны»</td>
+            </tr>
+            <tr>
+              <td>факт</td>
+              <td>конкретное историческое событие, явление, процесс</td>
+              <td>податная реформа, введение паспортной системы для крестьян</td>
+            </tr>
+            <tr>
+              <td>объяснение связи</td>
+              <td>почему факт подтверждает или опровергает тезис</td>
+              <td>«привело к усилению крепостничества, которое замедляло становление капиталистического производства»</td>
+            </tr>
+            <tr>
+              <td>вывод</td>
+              <td>итог аргумента</td>
+              <td>«таким образом, преобразования Петра I не создали условий для успешного развития экономики»</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Совет:</strong> для подготовки к заданиям на аргументацию можно
+          использовать обучающие задания, в которых нужно доработать предложенные
+          «аргументы», найти ошибки и превратить их в верные аргументы.
+        </p>
+      </div>
+    </section>
+
+    <section id="essay">
+      <h2>12. историческое сочинение</h2>
+      <p>
+        Задание на историческое сочинение содержит несколько требований, выполнение
+        каждого из которых оценивается по отдельному критерию.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 11. критерии исторического сочинения</caption>
+          <thead>
+            <tr>
+              <th>критерий</th>
+              <th>что требуется</th>
+              <th>типичная ошибка</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>К1. Указание событий</td>
+              <td>
+                Указать два события (процесса, явления), относящихся к выбранному периоду.
+              </td>
+              <td>
+                Указание только имени монарха без указания на явление.
+              </td>
+            </tr>
+            <tr>
+              <td>К2. Исторические личности и их роль</td>
+              <td>
+                Указать конкретные действия личности, повлиявшие на ход и результат событий.
+              </td>
+              <td>
+                Указание процесса («командовал армией») вместо конкретного действия.
+              </td>
+            </tr>
+            <tr>
+              <td>К3. Причинно-следственные связи</td>
+              <td>
+                Указать две причинно-следственные связи.
+              </td>
+              <td>
+                Указание желания деятеля вместо связи; указание следствия без причины.
+              </td>
+            </tr>
+            <tr>
+              <td>К4. Влияние на дальнейшую историю</td>
+              <td>
+                Указать влияние событий периода на дальнейшую историю России.
+              </td>
+              <td>
+                Общий вывод вместо указания влияния; указание времени существования явления.
+              </td>
+            </tr>
+            <tr>
+              <td>К5. Исторические термины</td>
+              <td>
+                Корректно использовать хотя бы один исторический термин, понятие.
+              </td>
+              <td>
+                Некорректное использование термина.
+              </td>
+            </tr>
+            <tr>
+              <td>К6. Фактические ошибки</td>
+              <td>
+                Отсутствие фактических ошибок.
+              </td>
+              <td>
+                Ошибки в годах, событиях, именах, названиях.
+              </td>
+            </tr>
+            <tr>
+              <td>К7. Форма изложения</td>
+              <td>
+                Последовательный связный текст.
+              </td>
+              <td>
+                Комплект не связанных друг с другом ответов по пунктам плана.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>рекомендации</h3>
+      <ul>
+        <li>выбирать период, исходя из знания исторических деятелей;</li>
+        <li>указывать конкретные действия личностей;</li>
+        <li>не допускать фактических ошибок;</li>
+        <li>минимизировать объём сочинения;</li>
+        <li>писать только о тех фактах, в достоверности которых ученик уверен.</li>
+      </ul>
+
+      <div class="callout">
+        <p>
+          <strong>Пример задания:</strong> «Петру I не удалось заложить основы для
+          дальнейшего успешного развития экономики страны». Используя исторические
+          знания, приведите два аргумента, которыми можно подтвердить данную точку
+          зрения, и два аргумента, которыми можно опровергнуть её.
+        </p>
+      </div>
+    </section>
+
+    <section id="methods">
+      <h2>13. методика организации учебной деятельности</h2>
+      <p>
+        При работе со слабоуспевающими обучающимися важно дифференцировать не столько
+        сложность и объём заданий, сколько меру и характер оказываемой помощи.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 12. дифференциация помощи</caption>
+          <thead>
+            <tr>
+              <th>вид помощи</th>
+              <th>когда применяется</th>
+              <th>пример</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>подсказка элементов</td>
+              <td>
+                ученик не умеет анализировать изображение или карту
+              </td>
+              <td>
+                учитель указывает на ключевые элементы изображения
+              </td>
+            </tr>
+            <tr>
+              <td>подсказка источников информации</td>
+              <td>
+                ученик не знает материал
+              </td>
+              <td>
+                учитель рекомендует учебник, справочник, интернет-ресурс
+              </td>
+            </tr>
+            <tr>
+              <td>пошаговый алгоритм</td>
+              <td>
+                ученик не может выполнить задание целиком
+              </td>
+              <td>
+                учитель предлагает план выполнения задания
+              </td>
+            </tr>
+            <tr>
+              <td>образец выполнения</td>
+              <td>
+                ученик не понимает, что требуется
+              </td>
+              <td>
+                учитель показывает пример выполнения аналогичного задания
+              </td>
+            </tr>
+            <tr>
+              <td>снижение сложности</td>
+              <td>
+                ученик испытывает сильный стресс
+              </td>
+              <td>
+                учитель предлагает более простое задание для создания ситуации успеха
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Важно:</strong> задания, которые выполняют слабоуспевающие обучающиеся,
+          должны быть доступны для выполнения ими, но находиться в зоне их ближайшего
+          развития.
+        </p>
+      </div>
+    </section>
+
+    <section id="errors">
+      <h2>14. типичные ошибки и как их предотвращать</h2>
+      <p>
+        Системная работа с типичными ошибками помогает учителю не просто исправить конкретное
+        задание, а сформировать у ученика устойчивый способ действия.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 13. сводная карта типичных ошибок</caption>
+          <thead>
+            <tr>
+              <th>ошибка</th>
+              <th>как проявляется в работе</th>
+              <th>что делать учителю</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Неверная атрибуция карты</td>
+              <td>
+                Ученик определяет битву не по тому периоду, игнорирует легенду.
+              </td>
+              <td>
+                Тренировать чтение легенды первым шагом. Давать задания на поиск уникальных маркеров (города, границы).
+              </td>
+            </tr>
+            <tr>
+              <td>Подмена факта мнением в источнике</td>
+              <td>
+                Ученик принимает оценку автора за объективный исторический факт.
+              </td>
+              <td>
+                Учить разделять: «Автор говорит...» vs «Произошло...». Тренировать вопросы: кто пишет? зачем?
+              </td>
+            </tr>
+            <tr>
+              <td>Отсутствие связи в аргументации</td>
+              <td>
+                Приведён факт, но не объяснено, почему он подтверждает тезис.
+              </td>
+              <td>
+                Использовать шаблон: «Этот факт подтверждает тезис, потому что...».
+              </td>
+            </tr>
+            <tr>
+              <td>Фактические ошибки в сочинении</td>
+              <td>
+                Неверные даты, имена, события.
+              </td>
+              <td>
+                Выбирать только те периоды, где ученик уверен. Минимизировать объём ради точности.
+              </td>
+            </tr>
+            <tr>
+              <td>Путаница веков и дат</td>
+              <td>
+                Ошибка в определении эпохи памятника культуры.
+              </td>
+              <td>
+                Использовать опорные схемы: «XVI век — Иван Грозный — Стоглавый собор».
+              </td>
+            </tr>
+            <tr>
+              <td>Общие фразы вместо конкретики</td>
+              <td>
+                Ответ звучит правильно, но не содержит проверяемого факта.
+              </td>
+              <td>
+                Требовать название события, имя деятеля, год или документ.
+              </td>
+            </tr>
+            <tr>
+              <td>Нарушение логики изложения</td>
+              <td>
+                Текст распадается на отдельные предложения без переходов.
+              </td>
+              <td>
+                Вводить связки: поэтому, следовательно, в результате, таким образом.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="motivation">
+      <h2>15. мотивация и ситуация успеха</h2>
+      <p>
+        Для достижения высоких результатов в учёбе самое главное — это высокая мотивация
+        и создание ситуаций успеха.
+      </p>
+
+      <h3>виды мотивации</h3>
+      <ul>
+        <li>социальная мотивация — стремление хорошо учиться для будущего, для поступления в вуз;</li>
+        <li>познавательная мотивация — интерес к предмету, новой информации, удовольствие от процесса открытия нового.</li>
+      </ul>
+
+      <div class="callout">
+        <p>
+          <strong>Совет:</strong> только социальной мотивации мало. Достижению успеха
+          на экзамене способствует прежде всего познавательная мотивация.
+        </p>
+      </div>
+
+      <h3>создание ситуации успеха</h3>
+      <ul>
+        <li>одноразовое снижение сложности выполняемого задания;</li>
+        <li>предоставление возможности прорабатывать материал в собственном темпе;</li>
+        <li>организация индивидуальных или групповых занятий;</li>
+        <li>переход к следующим темам только после полного усвоения изучаемого материала.</li>
+      </ul>
+    </section>
+
+    <section id="assessment">
+      <h2>16. формирующее оценивание</h2>
+      <p>
+        Формирующее оценивание — это оценивание для обучения. Оно помогает учителю и ученику
+        понять, насколько успешно идёт сам учебный процесс, а не только зафиксировать
+        итоговый результат.
+      </p>
+
+      <h3>принципы</h3>
+      <ul>
+        <li>оценивание ученика относительно его самого, а не относительно других;</li>
+        <li>проверка развития навыков, а не приписывание способностей;</li>
+        <li>быстрая и оперативная обратная связь;</li>
+        <li>поиск лучших учебных достижений, а не только типичных ошибок;</li>
+        <li>открытость и понятность критериев;</li>
+        <li>регулярность: оценивание встроено в урок;</li>
+        <li>участие ученика в самооценке и взаимопроверке.</li>
+      </ul>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 14. виды оценивания на уроках истории</caption>
+          <thead>
+            <tr>
+              <th>вид</th>
+              <th>когда проводится</th>
+              <th>цель</th>
+              <th>инструменты</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>предварительное</td>
+              <td>
+                в начале года или перед новой темой.
+              </td>
+              <td>
+                выяснить уровень готовности, обнаружить пробелы в хронологии, фактах, деятелях,
+                картах, источниках.
+              </td>
+              <td>
+                мини-диагностика, устный опрос, таблица «знаю / не знаю», работа с картой.
+              </td>
+            </tr>
+            <tr>
+              <td>текущее</td>
+              <td>
+                в процессе обучения.
+              </td>
+              <td>
+                констатировать достижения, корректировать способ действия, развивать самоконтроль.
+              </td>
+              <td>
+                карточки с алгоритмом, взаимопроверка причинно-следственных связей, анализ ошибки.
+              </td>
+            </tr>
+            <tr>
+              <td>промежуточное</td>
+              <td>
+                после большой темы или раздела.
+              </td>
+              <td>
+                проверить соответствие результата требованиям и довести до нужного уровня.
+              </td>
+              <td>
+                опорная таблица, тематическая работа, мини-сочинение, защита карты или источника.
+              </td>
+            </tr>
+            <tr>
+              <td>итоговое</td>
+              <td>
+                после изучения курса или его части.
+              </td>
+              <td>
+                зафиксировать уровень освоения знаний и умений.
+              </td>
+              <td>
+                комбинированная проверочная работа, разбор типичных ошибок, повторный срез.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Работа над ошибками</strong> должна быть не наказанием, а материалом для роста:
+          ученик определяет тип ошибки, находит факт или связь, записывает верное решение,
+          приводит свой пример.
+        </p>
+      </div>
+    </section>
+
+    <section id="exam">
+      <h2>17. организация подготовки к экзамену</h2>
+      <p>
+        Успех выполнения экзаменационной работы зависит не только от знания истории,
+        но и от умения работать с инструкциями, таблицами, картами, изображениями, источниками
+        и формулировать полный ответ.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 15. практические ориентиры подготовки</caption>
+          <thead>
+            <tr>
+              <th>аспект</th>
+              <th>что делать учителю</th>
+              <th>что должен уметь ученик</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>инструкции</td>
+              <td>
+                Разбирать формулировки заданий, выделять глаголы: назовите, укажите, объясните,
+                выберите, установите соответствие.
+              </td>
+              <td>
+                Понимать, какое умение проверяется и какой ответ ожидается.
+              </td>
+            </tr>
+            <tr>
+              <td>повторение тем</td>
+              <td>
+                Использовать таблицу тем с отметками уровня освоения до и после повторения.
+              </td>
+              <td>
+                Видеть свои пробелы и работать по индивидуальному плану.
+              </td>
+            </tr>
+            <tr>
+              <td>исторические факты</td>
+              <td>
+                Формировать тематические наборы, а не решать варианты подряд.
+              </td>
+              <td>
+                Узнавать тип задания и применять отработанную стратегию.
+              </td>
+            </tr>
+            <tr>
+              <td>деятели</td>
+              <td>
+                Регулярно тренировать соотнесение личности, эпохи, события и поступка.
+              </td>
+              <td>
+                Называть конкретного участника и его действие.
+              </td>
+            </tr>
+            <tr>
+              <td>карты</td>
+              <td>
+                Включать карту в изучение нового материала, повторение и проверку.
+              </td>
+              <td>
+                Атрибутировать карту, читать легенду, находить объекты и направления.
+              </td>
+            </tr>
+            <tr>
+              <td>изображения</td>
+              <td>
+                Давать задания на узнавание и анализ марок, памятников, картин, схем.
+              </td>
+              <td>
+                Находить визуальные маркеры и соотносить их с эпохой.
+              </td>
+            </tr>
+            <tr>
+              <td>источники</td>
+              <td>
+                Учить разделять атрибуцию, поиск информации и контекстные знания.
+              </td>
+              <td>
+                Понимать, что можно взять из текста, а что требует внешних знаний.
+              </td>
+            </tr>
+            <tr>
+              <td>сочинение</td>
+              <td>
+                Тренировать выбор периода, план, проверку фактов, краткость.
+              </td>
+              <td>
+                Писать точный текст без выдуманных фактов и общих фраз.
+              </td>
+            </tr>
+            <tr>
+              <td>время</td>
+              <td>
+                Учить пропускать трудные задания, сначала выполнять знакомые.
+              </td>
+              <td>
+                Рационально распределять время и оставлять резерв на проверку.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Наименее эффективный способ подготовки</strong> — механическое прорешивание
+          вариантов. Гораздо полезнее систематическое освоение школьного курса, работа
+          с типичными ошибками и тематическая тренировка базовых умений.
+        </p>
+      </div>
+    </section>
+
+    <section id="checklist">
+      <h2>18. чек-лист учителя истории</h2>
+      <p>
+        Используйте этот список для планирования работы с классом, где высокая доля
+        обучающихся рискует не преодолеть минимальный порог. Пункты можно отмечать
+        прямо на странице. Отметки не сохраняются после перезагрузки.
+      </p>
+
+      <ul class="checklist" id="teacherChecklist">
+        <li role="checkbox" aria-checked="false" tabindex="0">проведена диагностика: факты, культура, карты, изображения, источники, аргументация, сочинение.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">определены 3–5 ключевых дефицитов класса.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">скорректирована рабочая программа при массовых пробелах.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">подготовлены тематические наборы заданий из открытого банка ФИПИ.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">на уроках используется вопрос «Как ты это узнал: по факту, карте, источнику или аргументу?».</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">ученики умеют выделять главные и неглавные исторические факты.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">отрабатывается связь фактов истории культуры с политическими и социально-экономическими процессами.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">используются контурные карты и картографические диктанты.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">разбираются изображения произведений культуры, памятников, исторических деятелей.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">отрабатывается работа с письменными историческими источниками.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">разбирается схема аргументации: тезис — факт — объяснение связи — вывод.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">историческое сочинение пишется по плану с проверкой критериев.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">ученики умеют указывать конкретные действия исторических личностей.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">отрабатывается установление причинно-следственных связей.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">ученики умеют указывать влияние событий на дальнейшую историю.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">используется дифференциация помощи, а не только сложности заданий.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">создаются ситуации успеха и поддерживается познавательная мотивация.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">используется формирующее оценивание с быстрой обратной связью.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">подготовка к экзамену не подменяет обучение истории как предмету.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">учитель регулярно фиксирует мини-успехи ученика, а не только ошибки.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">добавлены приёмы запоминания дат и опорные хронологические схемы.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">проведён итоговый срез по темам и составлен план коррекции.</li>
+      </ul>
+    </section>
+
+    <section id="about">
+      <h2>19. о проекте</h2>
+      <div class="two-col">
+        <article class="card">
+          <h3>статус проекта</h3>
+          <p>
+            Независимый бесплатный социальный офлайн-ресурс для учителей истории, методистов,
+            классных руководителей, тьюторов и педагогических наставников.
+          </p>
+          <p>
+            Проект не является официальным ресурсом органа образования и не заменяет
+            профессиональную переподготовку или повышение квалификации.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>методика</h3>
+          <p>
+            Материал построен на идее адресной работы с учебными рисками: сначала диагностика,
+            затем корректировка программы, затем системный урок и формирующее оценивание.
+          </p>
+          <p>
+            Особое внимание уделяется историческим фактам, культуре, картам, изображениям,
+            источникам, аргументации и историческому сочинению.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>актуальность</h3>
+          <p>
+            Основой служат методические рекомендации по анализу типичных ошибок участников ЕГЭ
+            по истории. Формат экзаменационных заданий может изменяться, поэтому
+            перед практическим использованием нужно сверять нумерацию и критерии
+            с действующей спецификацией.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>офлайн-формат</h3>
+          <p>
+            Страница работает без интернета, не собирает персональные данные, не содержит
+            рекламы и может быть сохранена на компьютер, флеш-накопитель или распечатана в PDF.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="support">
+      <h2>20. поддержать проект</h2>
+      <div class="support-card">
+        <p>
+          Приложение бесплатное, без рекламы и без сбора персональных данных.
+        </p>
+
+        <p>
+          Проект входит в экосистему независимых офлайн-инструментов ANTI-AI SHIELD.
+          Поддержка добровольная и не влияет на доступ к материалам.
+        </p>
+
+        <div class="inline-control">
+          <span><strong>телефон для перевода:</strong></span>
+          <a class="phone" href="tel:+79202275676">+7 920 227-56-76</a>
+          <button class="btn small" type="button" data-action="copy-phone">копировать номер</button>
+        </div>
+
+        <p>
+          Если вы не можете поддержать деньгами, вы всё равно помогаете проекту:
+          сообщайте об ошибках, предлагайте улучшения и переводите материалы.
+        </p>
+
+        <p>
+          <strong>экосистема проектов:</strong>
+          <a href="https://ancf-hue.github.io/" target="_blank" rel="noopener noreferrer">ANTI-AI SHIELD</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      анти ии qwen академия • бесплатный html-проект • методические рекомендации по истории • 2027
+    </div>
+  </footer>
+
+  <div id="toastRegion" aria-live="polite" aria-atomic="false"></div>
+
+  <script>
+    "use strict";
+
+    const PHONE_TEXT = "+7 920 227-56-76";
+
+    function showToast(message, type = "success") {
+      const region = document.getElementById("toastRegion");
+      if (!region) return;
+
+      const toast = document.createElement("div");
+      toast.className = "toast" + (type === "error" ? " error" : "");
+      toast.textContent = message;
+      region.appendChild(toast);
+
+      setTimeout(() => {
+        toast.remove();
+      }, 3200);
+    }
+
+    function fallbackCopy(text) {
+      const textarea = document.createElement("textarea");
+      textarea.value = text;
+      textarea.style.position = "fixed";
+      textarea.style.opacity = "0";
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+
+      try {
+        const ok = document.execCommand("copy");
+        if (ok) {
+          showToast("номер скопирован в буфер обмена.");
+        } else {
+          showToast("не удалось скопировать. номер: " + text, "error");
+        }
+      } catch (error) {
+        showToast("не удалось скопировать. номер: " + text, "error");
+      }
+
+      textarea.remove();
+    }
+
+    async function copyPhone() {
+      const textToCopy = PHONE_TEXT;
+
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(textToCopy);
+          showToast("номер скопирован в буфер обмена.");
+          return;
+        } catch (error) {
+          fallbackCopy(textToCopy);
+          return;
+        }
+      }
+
+      fallbackCopy(textToCopy);
+    }
+
+    function toggleChecklistItem(item) {
+      const isDone = item.classList.toggle("done");
+      item.setAttribute("aria-checked", isDone ? "true" : "false");
+    }
+
+    document.addEventListener("click", (event) => {
+      const copyButton = event.target.closest("[data-action='copy-phone']");
+      if (copyButton) {
+        event.preventDefault();
+        copyPhone();
+        return;
+      }
+
+      const checklistItem = event.target.closest(".checklist li[role='checkbox']");
+      if (checklistItem) {
+        toggleChecklistItem(checklistItem);
+      }
+    });
+
+    document.addEventListener("keydown", (event) => {
+      const checklistItem = event.target.closest(".checklist li[role='checkbox']");
+      if (!checklistItem) return;
+
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        toggleChecklistItem(checklistItem);
+      }
+    });
+  </script>
+</body>
+</html>
